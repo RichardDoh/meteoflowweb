@@ -2,11 +2,11 @@
 
 **Empowering Weather. Connecting the World.** · *Digitalize. Communicate. Innovate.*
 
-The official corporate website of MeteoFlow, an internationally recognized weather and climate technology initiative. Version 2.0 has six pages (Home, About Us, Services, Partnerships, News & Media, Contact), a file-based newsroom, verified international recognition (Digital Tech Summit 2026, Copenhagen), and partnership, investment and general enquiry forms backed by a real submission pipeline.
+The official corporate website of MeteoFlow, an internationally recognized weather and climate technology initiative. This website has six pages (Home, About Us, Services, Partnerships, News & Media, Contact), a file-based newsroom, verified international recognition (Digital Tech Summit 2026, Copenhagen), and partnership, investment and general enquiry forms backed by a real submission pipeline.
 
 **Atmospheric Intelligence edition:** a live Three.js Earth hero (Natural Earth coastlines, clouds, atmospheric scattering, wind streamlines), page-specific atmospheric visuals and an editorial design system. See [docs/VISUAL_TRANSFORMATION_REPORT.md](docs/VISUAL_TRANSFORMATION_REPORT.md).
 
-The site deliberately contains **no prototype material**: no screenshots, demos, technical architecture or demo requests. It reuses only the authentic MeteoFlow brand assets (logo files, colour tokens, self-hosted fonts).
+
 
 ## Quick start
 
